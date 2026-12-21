@@ -1,0 +1,17 @@
+# Local backup of the imported template's original Git metadata (reversible import)
+test-application/.git.template-backup/
+
+# Flutter / build junk
+.dart_tool/
+build/
+.idea/
+*.iml
+android/local.properties
+
+# Generated release artifacts
+*.apk
+*.aab
+
+# OS noise
+.DS_Store
+Thumbs.db
